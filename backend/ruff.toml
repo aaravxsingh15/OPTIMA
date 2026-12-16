@@ -1,0 +1,6 @@
+line-length = 210
+exclude = [".venv"]
+
+[lint]
+select = ["E", "F", "W", "B", "I"]
+ignore = ["B905", "B008"]  # zip strictness; FastAPI File()/Form() defaults

@@ -1,0 +1,125 @@
+case_id,activity,start_timestamp,kind
+INS-00018,Payout,2024-01-04 13:20:09,cost
+INS-00028,Claim Assessment,2024-01-04 13:31:34,cost
+INS-00016,Settlement Approval,2024-01-04 17:34:38,both
+INS-00030,Payout,2024-01-08 08:00:00,duration
+INS-00032,Payout,2024-01-08 14:57:47,duration
+INS-00039,Additional Information Request,2024-01-09 09:56:27,both
+INS-00026,Settlement Approval,2024-01-10 08:24:40,duration
+INS-00056,Payout,2024-01-11 11:33:21,duration
+INS-00067,Payout,2024-01-12 15:00:30,duration
+INS-00065,Payout,2024-01-15 11:15:17,cost
+INS-00084,Claim Registered,2024-01-16 11:22:00,cost
+INS-00083,Claim Assessment,2024-01-16 13:25:16,duration
+INS-00151,Claim Assessment,2024-01-30 10:54:16,cost
+INS-00162,Coverage Verification,2024-01-31 10:39:16,both
+INS-00185,Claim Registered,2024-02-02 13:11:35,cost
+INS-00186,Claim Registered,2024-02-02 16:27:32,cost
+INS-00195,Claim Registered,2024-02-05 14:47:51,cost
+INS-00204,Claim Registered,2024-02-06 12:48:53,both
+INS-00204,Claim Assessment,2024-02-07 11:29:35,duration
+INS-00198,Additional Information Request,2024-02-07 13:27:29,both
+INS-00210,Settlement Approval,2024-02-08 14:18:21,both
+INS-00219,Claim Registered,2024-02-09 08:07:01,both
+INS-00227,Payout,2024-02-14 12:18:55,duration
+INS-00246,Claim Assessment,2024-02-19 08:00:00,duration
+INS-00262,Settlement Approval,2024-02-21 12:11:11,both
+INS-00277,Claim Assessment,2024-02-27 10:54:49,duration
+INS-00278,Claim Assessment,2024-02-27 13:15:51,cost
+INS-00278,Settlement Approval,2024-02-28 08:00:00,cost
+INS-00291,Coverage Verification,2024-02-29 12:24:48,duration
+INS-00291,Additional Information Request,2024-03-04 08:00:00,duration
+INS-00303,Claim Registered,2024-03-04 10:07:27,cost
+INS-00314,Fraud Screening,2024-03-06 08:00:00,duration
+INS-00314,Payout,2024-03-07 12:30:16,both
+INS-00313,Claim Assessment,2024-03-07 15:01:03,duration
+INS-00335,Coverage Verification,2024-03-12 12:42:45,both
+INS-00339,Coverage Verification,2024-03-14 11:25:37,both
+INS-00346,Claim Registered,2024-03-15 12:42:00,duration
+INS-00354,Payout,2024-03-20 08:00:00,both
+INS-00349,Payout,2024-03-20 12:34:51,cost
+INS-00399,Claim Assessment,2024-03-28 08:00:00,cost
+INS-00436,Coverage Verification,2024-04-09 15:03:06,cost
+INS-00430,Additional Information Request,2024-04-09 15:19:46,both
+INS-00441,Settlement Approval,2024-04-11 16:15:41,both
+INS-00446,Claim Assessment,2024-04-12 13:27:08,both
+INS-00467,Settlement Approval,2024-04-19 08:00:00,both
+INS-00509,Claim Assessment,2024-05-02 10:30:25,both
+INS-00535,Claim Assessment,2024-05-08 08:00:00,duration
+INS-00570,Claim Assessment,2024-05-14 17:53:47,duration
+INS-00559,Additional Information Request,2024-05-15 08:00:00,duration
+INS-00601,Payout,2024-05-22 11:06:17,both
+INS-00624,Claim Registered,2024-05-27 10:11:46,cost
+INS-00621,Additional Information Request,2024-05-28 11:01:45,duration
+INS-00631,Settlement Approval,2024-05-31 14:53:52,duration
+INS-00652,Coverage Verification,2024-06-05 08:00:00,both
+INS-00658,Claim Assessment,2024-06-06 08:00:00,duration
+INS-00650,Settlement Approval,2024-06-06 09:27:35,cost
+INS-00699,Claim Registered,2024-06-14 14:33:36,cost
+INS-00706,Claim Assessment,2024-06-18 08:00:00,both
+INS-00732,Claim Assessment,2024-06-24 08:00:00,duration
+INS-00743,Coverage Verification,2024-06-24 16:53:43,cost
+INS-00740,Payout,2024-06-26 12:40:56,duration
+INS-00742,Additional Information Request,2024-06-27 08:00:00,both
+INS-00786,Coverage Verification,2024-07-02 15:21:40,duration
+INS-00783,Coverage Verification,2024-07-02 15:49:54,duration
+INS-00800,Claim Registered,2024-07-05 11:40:03,duration
+INS-00796,Settlement Approval,2024-07-05 15:30:18,duration
+INS-00810,Additional Information Request,2024-07-09 08:00:00,cost
+INS-00805,Claim Assessment,2024-07-12 14:47:31,cost
+INS-00847,Settlement Approval,2024-07-16 10:15:06,cost
+INS-00835,Settlement Approval,2024-07-16 12:35:33,both
+INS-00879,Coverage Verification,2024-07-19 17:00:16,duration
+INS-00895,Settlement Approval,2024-07-24 08:00:00,both
+INS-00912,Claim Assessment,2024-07-26 08:00:00,both
+INS-00911,Claim Assessment,2024-07-26 08:00:00,both
+INS-00901,Additional Information Request,2024-07-26 08:28:12,both
+INS-00911,Claim Assessment,2024-07-29 15:03:13,duration
+INS-00931,Settlement Approval,2024-07-31 09:13:11,duration
+INS-00932,Additional Information Request,2024-08-01 10:30:00,both
+INS-00949,Claim Assessment,2024-08-02 08:00:00,both
+INS-00953,Claim Registered,2024-08-02 08:30:41,cost
+INS-00936,Payout,2024-08-02 10:37:13,duration
+INS-00962,Settlement Approval,2024-08-06 17:43:15,cost
+INS-01001,Coverage Verification,2024-08-13 16:20:08,both
+INS-01011,Coverage Verification,2024-08-14 16:57:14,cost
+INS-01029,Settlement Approval,2024-08-26 14:14:51,cost
+INS-01051,Settlement Approval,2024-08-26 15:30:44,both
+INS-01102,Coverage Verification,2024-09-02 15:36:07,both
+INS-01113,Payout,2024-09-05 13:38:29,duration
+INS-01149,Coverage Verification,2024-09-12 14:18:31,duration
+INS-01174,Settlement Approval,2024-09-19 17:48:31,duration
+INS-01203,Settlement Approval,2024-09-26 08:00:00,both
+INS-01210,Claim Assessment,2024-09-26 13:29:27,cost
+INS-01221,Additional Information Request,2024-10-01 17:45:32,cost
+INS-01236,Claim Registered,2024-10-02 09:46:52,cost
+INS-01230,Payout,2024-10-02 17:44:47,cost
+INS-01252,Settlement Approval,2024-10-08 08:00:00,both
+INS-01258,Payout,2024-10-09 16:11:28,both
+INS-01284,Claim Registered,2024-10-10 15:59:19,duration
+INS-01293,Claim Assessment,2024-10-15 12:48:39,duration
+INS-01295,Payout,2024-10-16 08:00:00,duration
+INS-01300,Payout,2024-10-16 17:54:39,both
+INS-01302,Settlement Approval,2024-10-17 11:20:14,duration
+INS-01341,Claim Assessment,2024-10-24 16:12:09,cost
+INS-01378,Claim Assessment,2024-11-05 08:00:00,duration
+INS-01375,Payout,2024-11-05 12:29:16,both
+INS-01390,Settlement Approval,2024-11-14 14:38:13,duration
+INS-01421,Claim Registered,2024-11-14 15:49:53,cost
+INS-01423,Claim Registered,2024-11-14 16:45:28,both
+INS-01441,Coverage Verification,2024-11-19 15:52:27,both
+INS-01481,Fraud Screening,2024-11-28 08:00:00,duration
+INS-01489,Claim Assessment,2024-12-02 11:09:07,both
+INS-01501,Settlement Approval,2024-12-03 12:02:30,both
+INS-01507,Claim Assessment,2024-12-04 10:37:09,cost
+INS-01506,Settlement Approval,2024-12-06 08:41:57,both
+INS-01530,Claim Registered,2024-12-09 14:46:03,both
+INS-01524,Additional Information Request,2024-12-10 08:37:46,both
+INS-01541,Payout,2024-12-16 16:33:26,duration
+INS-01544,Payout,2024-12-17 13:04:08,both
+INS-01564,Coverage Verification,2024-12-19 08:00:00,duration
+INS-01567,Claim Assessment,2024-12-20 08:33:56,cost
+INS-01566,Payout,2024-12-23 16:01:27,both
+INS-01584,Claim Assessment,2024-12-25 10:42:09,duration
+INS-01578,Payout,2024-12-26 13:16:26,duration
+INS-01595,Claim Assessment,2024-12-27 09:43:47,duration

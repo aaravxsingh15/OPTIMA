@@ -1,0 +1,46 @@
+[
+  {
+    "id": "banking_loan_approval",
+    "label": "Banking - Loan approval (synthetic)",
+    "synthetic": true,
+    "events": 12735,
+    "cases": 1376,
+    "seed": 11,
+    "injected_anomalies": 156,
+    "csv": "banking_loan_approval.csv",
+    "xlsx": "banking_loan_approval.xlsx"
+  },
+  {
+    "id": "manufacturing_production",
+    "label": "Manufacturing - Production order (synthetic)",
+    "synthetic": true,
+    "events": 11588,
+    "cases": 1584,
+    "seed": 22,
+    "injected_anomalies": 135,
+    "csv": "manufacturing_production.csv",
+    "xlsx": "manufacturing_production.xlsx"
+  },
+  {
+    "id": "procurement_purchasing",
+    "label": "Procurement - Purchase-to-pay (synthetic)",
+    "synthetic": true,
+    "events": 13298,
+    "cases": 1740,
+    "seed": 33,
+    "injected_anomalies": 192,
+    "csv": "procurement_purchasing.csv",
+    "xlsx": "procurement_purchasing.xlsx"
+  },
+  {
+    "id": "insurance_claim_processing",
+    "label": "Insurance - Claim processing (synthetic)",
+    "synthetic": true,
+    "events": 9032,
+    "cases": 1619,
+    "seed": 44,
+    "injected_anomalies": 124,
+    "csv": "insurance_claim_processing.csv",
+    "xlsx": "insurance_claim_processing.xlsx"
+  }
+]

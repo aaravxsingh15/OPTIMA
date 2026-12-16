@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "web": { "root": "frontend/", "framework": "nextjs" },
+    "analytics": {
+      "root": "backend/",
+      "framework": "fastapi",
+      "entrypoint": "main:app",
+      "functions": { "main.py": { "maxDuration": 120, "excludeFiles": "{tests/**,datasets/ground_truth/**}" } }
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": { "service": "analytics" } },
+    { "source": "/(.*)", "destination": { "service": "web" } }
+  ]
+}

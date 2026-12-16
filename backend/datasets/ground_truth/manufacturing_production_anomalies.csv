@@ -1,0 +1,136 @@
+case_id,activity,start_timestamp,kind
+MAN-00012,Material Preparation,2024-01-02 21:30:43,duration
+MAN-00028,Order Release,2024-01-04 14:39:25,both
+MAN-00024,Quality Inspection,2024-01-05 12:41:53,cost
+MAN-00031,Packaging,2024-01-08 11:32:40,cost
+MAN-00046,Assembly,2024-01-10 06:00:00,both
+MAN-00041,Dispatch,2024-01-10 07:35:57,both
+MAN-00045,Assembly,2024-01-10 09:26:15,cost
+MAN-00065,Assembly,2024-01-15 18:53:02,both
+MAN-00059,Rework Station,2024-01-16 12:25:54,both
+MAN-00072,Packaging,2024-01-18 06:00:00,both
+MAN-00076,Quality Inspection,2024-01-18 14:52:32,duration
+MAN-00088,CNC Machining,2024-01-22 14:24:14,cost
+MAN-00119,CNC Machining,2024-02-01 11:31:48,both
+MAN-00139,Dispatch,2024-02-07 17:32:48,duration
+MAN-00159,Order Release,2024-02-09 11:54:42,both
+MAN-00162,Packaging,2024-02-13 18:18:25,both
+MAN-00178,Material Preparation,2024-02-16 11:00:32,cost
+MAN-00178,Dispatch,2024-02-19 14:42:38,both
+MAN-00187,CNC Machining,2024-02-19 18:00:02,cost
+MAN-00195,CNC Machining,2024-02-22 06:00:00,duration
+MAN-00208,Order Release,2024-02-23 14:18:18,both
+MAN-00229,Material Preparation,2024-02-29 11:36:12,duration
+MAN-00225,Packaging,2024-03-01 09:04:40,both
+MAN-00239,Assembly,2024-03-05 06:00:00,both
+MAN-00249,Quality Inspection,2024-03-06 12:31:54,both
+MAN-00253,Dispatch,2024-03-08 06:29:54,both
+MAN-00274,Assembly,2024-03-12 16:26:36,cost
+MAN-00286,Material Preparation,2024-03-12 19:14:02,cost
+MAN-00275,Packaging,2024-03-13 07:56:30,cost
+MAN-00294,Assembly,2024-03-15 06:00:00,cost
+MAN-00301,Quality Inspection,2024-03-19 06:00:00,both
+MAN-00304,Packaging,2024-03-19 15:37:09,both
+MAN-00310,Packaging,2024-03-19 19:40:56,duration
+MAN-00307,Dispatch,2024-03-20 06:17:19,both
+MAN-00335,Material Preparation,2024-03-22 18:54:56,duration
+MAN-00335,Packaging,2024-03-25 17:29:36,both
+MAN-00353,Packaging,2024-03-28 06:00:00,cost
+MAN-00355,Dispatch,2024-03-28 15:02:59,duration
+MAN-00373,Order Release,2024-04-01 19:59:32,cost
+MAN-00368,Packaging,2024-04-02 21:41:30,duration
+MAN-00416,Order Release,2024-04-12 14:08:08,cost
+MAN-00419,Order Release,2024-04-12 17:36:59,cost
+MAN-00416,CNC Machining,2024-04-15 06:00:00,both
+MAN-00423,Order Release,2024-04-15 16:01:16,duration
+MAN-00422,Assembly,2024-04-16 06:00:00,cost
+MAN-00433,CNC Machining,2024-04-17 06:00:00,duration
+MAN-00451,Packaging,2024-04-22 20:40:55,both
+MAN-00451,Dispatch,2024-04-23 09:03:20,both
+MAN-00463,Quality Inspection,2024-04-25 14:20:46,duration
+MAN-00464,Dispatch,2024-04-25 15:59:31,cost
+MAN-00477,Assembly,2024-04-26 16:45:24,cost
+MAN-00479,Packaging,2024-04-29 06:00:00,cost
+MAN-00490,Quality Inspection,2024-04-30 07:41:50,both
+MAN-00549,Dispatch,2024-05-16 06:00:00,duration
+MAN-00566,Assembly,2024-05-17 06:00:00,duration
+MAN-00571,Order Release,2024-05-20 07:48:21,cost
+MAN-00574,Rework Station,2024-05-21 21:37:32,cost
+MAN-00614,Assembly,2024-05-29 06:00:00,both
+MAN-00640,Material Preparation,2024-06-03 18:16:29,duration
+MAN-00641,CNC Machining,2024-06-04 08:39:35,duration
+MAN-00643,Material Preparation,2024-06-04 19:35:11,duration
+MAN-00651,CNC Machining,2024-06-06 20:47:08,both
+MAN-00663,Material Preparation,2024-06-10 21:57:00,duration
+MAN-00693,Packaging,2024-06-17 18:23:39,duration
+MAN-00691,Dispatch,2024-06-19 06:00:00,duration
+MAN-00702,Quality Inspection,2024-06-21 06:00:00,cost
+MAN-00708,Dispatch,2024-06-21 16:39:28,both
+MAN-00715,Packaging,2024-06-24 19:35:56,duration
+MAN-00735,CNC Machining,2024-06-27 16:12:56,cost
+MAN-00742,Material Preparation,2024-06-28 17:23:02,cost
+MAN-00747,Material Preparation,2024-07-01 09:49:35,duration
+MAN-00764,CNC Machining,2024-07-08 09:34:44,cost
+MAN-00769,Assembly,2024-07-09 06:00:00,cost
+MAN-00813,Quality Inspection,2024-07-18 09:44:00,cost
+MAN-00826,Dispatch,2024-07-24 21:52:02,cost
+MAN-00839,CNC Machining,2024-07-25 17:51:39,both
+MAN-00840,CNC Machining,2024-07-25 18:19:57,both
+MAN-00856,Dispatch,2024-08-01 20:24:55,both
+MAN-00874,Order Release,2024-08-07 14:49:03,both
+MAN-00875,Assembly,2024-08-08 18:30:29,cost
+MAN-00891,Packaging,2024-08-14 08:08:33,both
+MAN-00903,Quality Inspection,2024-08-15 10:29:18,both
+MAN-00917,Order Release,2024-08-16 17:05:30,cost
+MAN-00921,Rework Station,2024-08-20 16:16:22,duration
+MAN-00932,CNC Machining,2024-08-20 17:38:25,cost
+MAN-00931,Dispatch,2024-08-21 06:38:09,both
+MAN-00955,Material Preparation,2024-08-26 07:44:17,both
+MAN-00996,Assembly,2024-09-05 17:18:45,duration
+MAN-01008,Material Preparation,2024-09-09 06:00:00,both
+MAN-01036,Quality Inspection,2024-09-17 06:00:00,both
+MAN-01039,Dispatch,2024-09-18 19:00:00,both
+MAN-01061,Assembly,2024-09-23 06:00:00,duration
+MAN-01066,Assembly,2024-09-23 06:00:00,both
+MAN-01070,Order Release,2024-09-23 11:38:43,cost
+MAN-01063,Assembly,2024-09-23 12:43:28,duration
+MAN-01083,Assembly,2024-09-25 11:02:21,both
+MAN-01077,Dispatch,2024-09-25 14:06:54,duration
+MAN-01105,Order Release,2024-09-27 14:40:46,cost
+MAN-01098,Quality Inspection,2024-09-27 19:05:07,both
+MAN-01106,Quality Inspection,2024-09-30 16:29:16,cost
+MAN-01119,CNC Machining,2024-10-02 07:34:05,duration
+MAN-01131,CNC Machining,2024-10-02 20:47:38,cost
+MAN-01124,Dispatch,2024-10-03 18:50:28,cost
+MAN-01150,CNC Machining,2024-10-07 07:49:53,duration
+MAN-01146,Packaging,2024-10-07 10:03:17,cost
+MAN-01154,Rework Station,2024-10-08 16:03:52,cost
+MAN-01169,Packaging,2024-10-10 09:57:54,duration
+MAN-01178,Assembly,2024-10-11 06:00:00,duration
+MAN-01190,Material Preparation,2024-10-11 14:27:10,both
+MAN-01191,Packaging,2024-10-15 12:03:51,cost
+MAN-01235,Assembly,2024-10-24 06:00:00,cost
+MAN-01242,Order Release,2024-10-24 10:09:29,duration
+MAN-01329,Dispatch,2024-11-11 12:45:34,cost
+MAN-01339,Dispatch,2024-11-12 19:05:52,cost
+MAN-01366,Packaging,2024-11-19 15:58:10,cost
+MAN-01417,CNC Machining,2024-11-27 20:52:14,duration
+MAN-01418,CNC Machining,2024-11-28 06:00:00,cost
+MAN-01435,CNC Machining,2024-12-03 06:00:00,cost
+MAN-01456,Order Release,2024-12-04 13:24:35,both
+MAN-01452,CNC Machining,2024-12-04 18:09:22,cost
+MAN-01461,Packaging,2024-12-09 16:41:45,both
+MAN-01508,Material Preparation,2024-12-16 15:19:04,duration
+MAN-01500,Quality Inspection,2024-12-16 17:45:13,cost
+MAN-01494,Packaging,2024-12-16 17:27:50,both
+MAN-01518,Rework Station,2024-12-19 13:18:02,cost
+MAN-01518,Quality Inspection,2024-12-19 20:43:42,cost
+MAN-01531,Order Release,2024-12-20 07:01:43,duration
+MAN-01525,Quality Inspection,2024-12-20 09:56:43,cost
+MAN-01538,Material Preparation,2024-12-23 06:00:00,both
+MAN-01534,Rework Station,2024-12-24 06:00:00,both
+MAN-01538,Assembly,2024-12-24 13:55:45,duration
+MAN-01544,Dispatch,2024-12-24 19:50:28,duration
+MAN-01561,Material Preparation,2024-12-26 19:58:05,both
+MAN-01565,Dispatch,2024-12-30 20:45:01,cost
+MAN-01583,Material Preparation,2025-01-01 07:27:39,cost

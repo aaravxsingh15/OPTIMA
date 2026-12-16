@@ -1,0 +1,12 @@
+.venv
+**/node_modules
+**/.next
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+.env*
+frontend/.messy.csv
+backend/tests
+backend/datasets/ground_truth
+docs
+demo

@@ -1,0 +1,193 @@
+case_id,activity,start_timestamp,kind
+PRO-00017,Goods Receipt,2024-01-05 08:40:43,both
+PRO-00029,Purchase Order Creation,2024-01-05 10:06:31,both
+PRO-00018,Goods Receipt,2024-01-05 14:15:29,duration
+PRO-00039,Requisition Review,2024-01-09 08:00:00,cost
+PRO-00046,Purchase Order Creation,2024-01-10 11:05:11,duration
+PRO-00065,Budget Approval,2024-01-12 13:13:41,both
+PRO-00064,Purchase Order Creation,2024-01-12 13:43:04,duration
+PRO-00074,Purchase Requisition,2024-01-15 09:40:06,both
+PRO-00084,Purchase Order Creation,2024-01-17 11:15:16,cost
+PRO-00110,Purchase Requisition,2024-01-22 08:41:58,duration
+PRO-00110,Requisition Review,2024-01-22 15:08:56,duration
+PRO-00115,Requisition Review,2024-01-22 15:15:05,duration
+PRO-00058,Invoice Dispute Resolution,2024-01-23 09:55:42,duration
+PRO-00122,Requisition Review,2024-01-23 16:48:23,both
+PRO-00123,Goods Receipt,2024-01-26 08:00:00,cost
+PRO-00128,Payment,2024-01-29 08:00:00,both
+PRO-00151,Invoice Matching,2024-02-07 11:03:21,cost
+PRO-00170,Invoice Matching,2024-02-09 08:00:00,duration
+PRO-00194,Payment,2024-02-12 15:37:19,duration
+PRO-00206,Payment,2024-02-19 15:21:53,cost
+PRO-00237,Budget Approval,2024-02-22 08:55:55,cost
+PRO-00226,Payment,2024-02-22 14:34:55,cost
+PRO-00228,Invoice Matching,2024-02-23 14:19:51,cost
+PRO-00258,Payment,2024-02-29 08:00:00,duration
+PRO-00282,Requisition Review,2024-02-29 14:34:28,cost
+PRO-00260,Invoice Matching,2024-02-29 15:05:51,cost
+PRO-00300,Requisition Review,2024-03-04 17:20:11,cost
+PRO-00303,Invoice Matching,2024-03-06 15:05:10,duration
+PRO-00305,Goods Receipt,2024-03-06 16:45:00,both
+PRO-00318,Requisition Correction,2024-03-08 08:00:00,both
+PRO-00347,Budget Approval,2024-03-14 08:00:00,duration
+PRO-00327,Invoice Matching,2024-03-14 12:25:23,duration
+PRO-00360,Requisition Review,2024-03-15 09:23:13,cost
+PRO-00352,Invoice Matching,2024-03-18 09:27:52,both
+PRO-00328,Invoice Dispute Resolution,2024-03-18 08:00:00,both
+PRO-00343,Payment,2024-03-19 09:30:14,cost
+PRO-00382,Budget Approval,2024-03-21 11:25:42,duration
+PRO-00434,Requisition Review,2024-04-01 08:48:01,both
+PRO-00436,Purchase Requisition,2024-04-01 08:37:21,cost
+PRO-00416,Invoice Matching,2024-04-01 12:54:42,cost
+PRO-00423,Goods Receipt,2024-04-02 10:33:08,both
+PRO-00439,Invoice Matching,2024-04-05 15:40:37,cost
+PRO-00460,Budget Approval,2024-04-09 08:00:00,cost
+PRO-00478,Purchase Requisition,2024-04-10 12:00:29,cost
+PRO-00473,Budget Approval,2024-04-10 15:56:12,both
+PRO-00466,Invoice Matching,2024-04-10 17:50:37,cost
+PRO-00495,Requisition Review,2024-04-16 08:00:00,cost
+PRO-00476,Invoice Dispute Resolution,2024-04-16 09:03:00,both
+PRO-00498,Purchase Order Creation,2024-04-16 12:39:24,cost
+PRO-00515,Budget Approval,2024-04-19 12:02:55,duration
+PRO-00532,Budget Approval,2024-04-24 08:29:30,duration
+PRO-00553,Purchase Order Creation,2024-04-25 13:24:22,duration
+PRO-00563,Purchase Requisition,2024-04-25 15:30:28,both
+PRO-00533,Invoice Matching,2024-04-29 08:00:00,cost
+PRO-00566,Budget Approval,2024-05-01 08:00:00,duration
+PRO-00606,Requisition Review,2024-05-07 14:06:52,duration
+PRO-00614,Invoice Matching,2024-05-13 11:34:01,both
+PRO-00610,Payment,2024-05-13 16:23:58,both
+PRO-00640,Requisition Review,2024-05-14 09:01:11,duration
+PRO-00652,Purchase Requisition,2024-05-15 08:37:57,cost
+PRO-00641,Purchase Order Creation,2024-05-15 11:13:58,cost
+PRO-00639,Goods Receipt,2024-05-16 08:00:00,both
+PRO-00639,Payment,2024-05-21 08:00:00,duration
+PRO-00663,Goods Receipt,2024-05-21 08:00:00,both
+PRO-00676,Requisition Review,2024-05-23 08:00:00,both
+PRO-00679,Requisition Review,2024-05-23 14:44:50,cost
+PRO-00675,Payment,2024-05-27 17:59:44,duration
+PRO-00693,Purchase Order Creation,2024-05-28 12:20:03,both
+PRO-00689,Purchase Order Creation,2024-05-28 13:06:05,duration
+PRO-00698,Purchase Order Creation,2024-05-29 08:00:00,both
+PRO-00692,Invoice Matching,2024-05-29 14:56:43,duration
+PRO-00704,Budget Approval,2024-05-30 08:00:00,cost
+PRO-00705,Goods Receipt,2024-06-03 09:58:28,duration
+PRO-00712,Goods Receipt,2024-06-03 13:00:30,both
+PRO-00735,Requisition Review,2024-06-04 16:25:04,both
+PRO-00714,Payment,2024-06-05 11:31:54,both
+PRO-00735,Goods Receipt,2024-06-07 08:00:00,cost
+PRO-00734,Goods Receipt,2024-06-07 12:57:59,cost
+PRO-00762,Purchase Requisition,2024-06-07 13:44:16,duration
+PRO-00754,Budget Approval,2024-06-10 10:36:31,cost
+PRO-00763,Budget Approval,2024-06-10 12:31:23,duration
+PRO-00781,Requisition Correction,2024-06-13 08:00:00,cost
+PRO-00790,Purchase Requisition,2024-06-13 10:11:54,cost
+PRO-00781,Budget Approval,2024-06-14 08:00:00,cost
+PRO-00796,Purchase Requisition,2024-06-14 10:35:15,both
+PRO-00802,Purchase Requisition,2024-06-17 09:11:23,both
+PRO-00809,Purchase Requisition,2024-06-18 12:58:30,duration
+PRO-00795,Payment,2024-06-20 08:00:00,both
+PRO-00823,Payment,2024-06-24 15:40:30,cost
+PRO-00837,Budget Approval,2024-06-25 16:59:16,both
+PRO-00825,Goods Receipt,2024-06-26 09:28:46,cost
+PRO-00825,Invoice Matching,2024-06-26 14:21:11,duration
+PRO-00851,Requisition Correction,2024-06-28 08:00:00,duration
+PRO-00844,Payment,2024-07-02 15:42:27,cost
+PRO-00857,Payment,2024-07-03 10:33:59,both
+PRO-00860,Payment,2024-07-04 16:14:32,duration
+PRO-00861,Payment,2024-07-04 16:23:29,duration
+PRO-00869,Goods Receipt,2024-07-05 08:00:00,duration
+PRO-00897,Payment,2024-07-16 13:58:37,both
+PRO-00918,Budget Approval,2024-07-16 17:48:55,duration
+PRO-00910,Invoice Matching,2024-07-17 17:22:29,both
+PRO-00935,Purchase Order Creation,2024-07-22 08:58:31,both
+PRO-00952,Requisition Review,2024-07-23 15:42:10,cost
+PRO-00954,Budget Approval,2024-07-24 08:33:40,both
+PRO-00942,Goods Receipt,2024-07-24 08:00:00,cost
+PRO-00952,Budget Approval,2024-07-24 09:00:47,duration
+PRO-00984,Requisition Review,2024-08-01 08:00:00,both
+PRO-00981,Budget Approval,2024-08-01 08:31:15,cost
+PRO-00979,Goods Receipt,2024-08-02 08:00:00,both
+PRO-00990,Invoice Matching,2024-08-05 10:46:49,duration
+PRO-00988,Payment,2024-08-06 08:00:00,both
+PRO-00986,Invoice Matching,2024-08-07 10:40:21,both
+PRO-00979,Payment,2024-08-09 12:48:06,duration
+PRO-01075,Requisition Review,2024-08-26 15:24:36,duration
+PRO-01064,Payment,2024-08-27 08:39:55,duration
+PRO-01085,Requisition Review,2024-08-28 14:44:11,duration
+PRO-01106,Requisition Review,2024-09-02 16:45:24,cost
+PRO-01104,Budget Approval,2024-09-03 08:00:00,cost
+PRO-01097,Goods Receipt,2024-09-04 08:00:00,duration
+PRO-01118,Goods Receipt,2024-09-09 08:55:06,both
+PRO-01137,Goods Receipt,2024-09-11 09:14:10,cost
+PRO-01121,Payment,2024-09-11 14:02:58,both
+PRO-01143,Purchase Order Creation,2024-09-11 16:34:23,cost
+PRO-01135,Goods Receipt,2024-09-12 08:00:00,duration
+PRO-01147,Purchase Order Creation,2024-09-16 12:25:26,both
+PRO-01151,Purchase Order Creation,2024-09-17 09:00:30,both
+PRO-01166,Purchase Requisition,2024-09-17 10:03:43,duration
+PRO-01160,Invoice Matching,2024-09-18 09:37:41,duration
+PRO-01179,Purchase Requisition,2024-09-20 14:52:25,cost
+PRO-01174,Budget Approval,2024-09-23 08:00:00,duration
+PRO-01198,Purchase Requisition,2024-09-25 12:47:45,both
+PRO-01208,Purchase Requisition,2024-09-27 08:25:37,duration
+PRO-01205,Invoice Matching,2024-09-30 11:50:10,both
+PRO-01186,Payment,2024-09-30 13:47:01,duration
+PRO-01224,Purchase Order Creation,2024-10-02 09:41:06,cost
+PRO-01244,Purchase Requisition,2024-10-04 15:40:04,cost
+PRO-01243,Goods Receipt,2024-10-08 08:00:00,cost
+PRO-01257,Purchase Requisition,2024-10-09 08:47:48,cost
+PRO-01256,Requisition Correction,2024-10-10 11:00:29,both
+PRO-01287,Purchase Requisition,2024-10-16 15:12:51,duration
+PRO-01281,Purchase Order Creation,2024-10-16 16:06:25,cost
+PRO-01301,Payment,2024-10-23 08:00:00,duration
+PRO-01308,Goods Receipt,2024-10-23 08:00:00,cost
+PRO-01294,Invoice Matching,2024-10-24 14:49:43,both
+PRO-01318,Goods Receipt,2024-10-25 08:00:00,cost
+PRO-01336,Budget Approval,2024-10-29 08:00:00,duration
+PRO-01359,Purchase Requisition,2024-10-31 08:22:29,cost
+PRO-01367,Purchase Order Creation,2024-11-05 09:48:44,duration
+PRO-01343,Payment,2024-11-05 08:21:16,duration
+PRO-01403,Purchase Requisition,2024-11-07 12:21:28,duration
+PRO-01367,Payment,2024-11-07 14:52:48,cost
+PRO-01397,Goods Receipt,2024-11-11 09:12:06,cost
+PRO-01391,Payment,2024-11-11 16:49:01,both
+PRO-01409,Goods Receipt,2024-11-13 09:45:22,duration
+PRO-01417,Invoice Matching,2024-11-14 11:31:37,duration
+PRO-01450,Purchase Requisition,2024-11-14 13:31:23,both
+PRO-01435,Purchase Order Creation,2024-11-14 14:13:43,cost
+PRO-01447,Requisition Review,2024-11-14 17:50:58,duration
+PRO-01431,Goods Receipt,2024-11-15 08:38:35,both
+PRO-01456,Purchase Requisition,2024-11-15 09:15:12,both
+PRO-01458,Purchase Requisition,2024-11-15 10:32:14,both
+PRO-01439,Payment,2024-11-18 14:16:11,duration
+PRO-01462,Purchase Order Creation,2024-11-18 14:51:33,duration
+PRO-01462,Payment,2024-11-19 17:27:40,cost
+PRO-01488,Purchase Requisition,2024-11-20 09:44:18,duration
+PRO-01469,Payment,2024-11-20 16:36:50,duration
+PRO-01485,Goods Receipt,2024-11-22 10:11:53,both
+PRO-01497,Invoice Matching,2024-11-25 17:45:20,cost
+PRO-01521,Requisition Review,2024-11-26 08:00:00,duration
+PRO-01530,Requisition Review,2024-11-27 09:19:00,both
+PRO-01534,Purchase Requisition,2024-11-27 09:17:46,duration
+PRO-01530,Goods Receipt,2024-11-29 08:00:00,cost
+PRO-01526,Invoice Matching,2024-11-29 10:46:03,duration
+PRO-01559,Purchase Order Creation,2024-12-03 10:21:31,cost
+PRO-01560,Requisition Review,2024-12-03 13:34:50,cost
+PRO-01585,Purchase Requisition,2024-12-05 15:27:51,both
+PRO-01565,Payment,2024-12-06 13:56:51,cost
+PRO-01598,Purchase Requisition,2024-12-09 11:29:18,cost
+PRO-01590,Invoice Matching,2024-12-10 11:46:51,duration
+PRO-01595,Goods Receipt,2024-12-11 15:16:27,both
+PRO-01612,Purchase Order Creation,2024-12-12 10:20:17,duration
+PRO-01623,Purchase Requisition,2024-12-12 11:45:38,duration
+PRO-01609,Goods Receipt,2024-12-13 08:00:00,cost
+PRO-01634,Requisition Review,2024-12-16 08:30:20,cost
+PRO-01639,Purchase Requisition,2024-12-16 08:18:56,duration
+PRO-01630,Invoice Dispute Resolution,2024-12-20 14:19:54,both
+PRO-01649,Invoice Matching,2024-12-23 11:20:14,both
+PRO-01663,Invoice Matching,2024-12-24 12:03:02,duration
+PRO-01680,Payment,2024-12-25 15:15:50,both
+PRO-01701,Purchase Order Creation,2024-12-26 09:34:07,duration
+PRO-01721,Purchase Order Creation,2024-12-30 11:12:48,both
+PRO-01726,Invoice Matching,2025-01-01 11:43:51,duration

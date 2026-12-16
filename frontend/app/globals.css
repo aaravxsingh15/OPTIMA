@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --color-navy: #0b1f3a;
+  --color-navy-2: #15305a;
+  --color-ink: #16243a;
+  --color-muted: #56657a;
+  --color-line: #dce3ec;
+  --color-page: #f5f7fa;
+  --color-blue: #2563eb;
+  --color-teal: #0f9d94;
+  --color-amber: #d97706;
+  --color-bad: #b42318;
+  --color-good: #0b7a55;
+}
+
+:root { color-scheme: light; }
+body { background: var(--color-page); color: var(--color-ink); font-variant-numeric: tabular-nums; }
+button, select, summary { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: 0.55; }
+:focus-visible { outline: 2px solid var(--color-blue); outline-offset: 2px; }
+.recharts-surface:focus { outline: none; }
+.react-flow__attribution { font-size: 9px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
